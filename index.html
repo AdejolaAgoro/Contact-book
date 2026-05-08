@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Adejola Contact Book | SIWES Project</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+<div class="contact-book">
+    <div class="book-header">
+        <h1>Adejola Contact Book</h1>
+        <p>Built for SIWES project</p>
+    </div>
+
+    <div class="book-body">
+        <div class="form-section">
+            <h2 id="form-title">Add new contact</h2>
+            <form id="contactForm">
+                <div class="input-group">
+                    <label>First Name:</label>
+                    <input type="text" id="firstName" placeholder="e.g., Adejola" required>
+                </div>
+                <div class="input-group">
+                    <label>Last Name:</label>
+                    <input type="text" id="lastName" placeholder="e.g., Agoro" required>
+                </div>
+                <div class="input-group">
+                    <label>Phone Number:</label>
+                    <input type="tel" id="phone" placeholder="+234 9024206373" required>
+                </div>
+                <div class="input-group">
+                    <label>Email Address:</label>
+                    <input type="email" id="email" placeholder="hello@example.com" required>
+                </div>
+                <div class="input-group">
+                    <label>Physical Address:</label>
+                    <textarea id="address" placeholder="Street, city, postal code ..."></textarea>
+                </div>
+                <div class="form-actions">
+                    <button type="submit" id="saveBtn">Save contact</button>
+                    <button type="button" id="cancelEditBtn" class="btn-secondary">Cancel</button>
+                </div>
+            </form>
+            
+        </div>
+
+        
+        <div class="list-section">
+            <div class="search-bar">
+                <span><i class="fa-solid fa-magnifying-glass"></i></span>
+                <input type="text" id="searchInput" placeholder="Search by name, phone, email...">
+            </div>
+            <div class="contact-stats">
+                <span class="badge" id="contactCount">0 contacts</span>
+                <button type="button" id="clearSearchBtn" class="btn-secondary" style="background:#e8dfcf; color:#4f4232;">Clear search</button>
+            </div>
+            <div id="contactsContainer" class="contact-grid">
+                
+                <div class="empty-message">No contacts yet. Add your first friend or client!</div>
+            </div>
+        </div>
+    </div>
+    <footer>
+     Made by Agoro Takbir Adejola,Matric Number- 230591283, 300level.
+    </footer>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
